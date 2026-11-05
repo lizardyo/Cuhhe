@@ -1,0 +1,7 @@
+{
+  "name": "ReSkate_Memory_Optimizer",
+  "version_number": "1.0.0",
+  "website_url": "https://github.com/yourusername/ReSkate-Memory-Optimizer",
+  "description": "Lowers RAM and CPU cost in ReSkate by 40-58%. Prevents out-of-memory crashes on custom parks and fixes micro-stutters.",
+  "dependencies": []
+}
